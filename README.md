@@ -6,4 +6,6 @@ Try the [free portfolio check](https://app.cryptoclarityai.com/demo?utm_source=g
 
 The current offer is [a $12 one-time report](https://cryptoclarityai.com/pricing?utm_source=github&utm_medium=repository&utm_campaign=public_readme) for portfolios of up to 25 supported coins. Review the live pricing page for the current report scope and terms before buying.
 
+Questions about what the paid report includes? [Email CCAI before buying](mailto:support@cryptoclarityai.com?subject=CCAI%20report%20question).
+
 [See an example report](https://cryptoclarityai.com/example-portfolio-report) or visit the [official CCAI site](https://cryptoclarityai.com/).
