@@ -1,14 +1,9 @@
-# Crypto Clarity AI Website
+# Crypto Clarity AI
 
-This repository contains the source code for the Crypto Clarity AI website. Crypto Clarity AI is a premium crypto portfolio intelligence tool that analyzes your holdings across 12 risk dimensions and surfaces hidden risks like concentration, correlation, drawdown, and volatility. It provides a 60‑second portfolio health test with no wallet connection, optional staking yield input, and generates an overall health score plus a detailed breakdown.
+Crypto Clarity AI helps you examine portfolio risk without connecting a wallet. It is a portfolio analyzer, not a transaction tracker.
 
-The website highlights features such as:
+Try the [free portfolio check](https://app.cryptoclarityai.com/demo). Enter up to three supported coins to see a portfolio health score, concentration findings, and examples of how market declines could affect the total value you entered. The results are scenarios, not predictions or investment advice.
 
-- **Instant 12D portfolio health score** and individual risk dimension scores.
-- **Concentration, correlation, volatility, drawdown, and allocation balance analysis**.
-- **Stress testing** of your portfolio under various market crash scenarios.
-- **Exact rebalancing guidance** based on your selected strategy (BTC Core, Balanced, or Aggressive Diversification).
-- **Staking‑aware future value projections**.
-- **No account, API keys or wallet signatures required**; all analysis runs client‑side for enhanced privacy.
+The current offer is [a $12 one-time report](https://cryptoclarityai.com/pricing) for portfolios of up to 25 supported coins. Review the live pricing page for the current report scope and terms before buying.
 
-To learn more or try the free 60‑second test, visit [cryptoclarityai.com](https://cryptoclarityai.com).
+[See an example report](https://cryptoclarityai.com/example-portfolio-report) or visit the [official CCAI site](https://cryptoclarityai.com/).
