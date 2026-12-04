@@ -28,6 +28,10 @@
       "destination": "/future-value.html"
     },
     {
+      "source": "/crypto-scenario-analysis",
+      "destination": "/scenario-analysis.html"
+    },
+    {
       "source": "/:path*",
       "destination": "https://cryptoclarityai-live.lovable.app/:path*"
     }
