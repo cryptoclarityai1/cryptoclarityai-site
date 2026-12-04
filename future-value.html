@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crypto Future Value Calculator | Hypothetical Scenarios | Crypto Clarity AI</title>
+<meta name="description" content="Explore a hypothetical future value using your own assumptions. Then check your actual crypto portfolio concentration and downside risk free.">
+<link rel="canonical" href="https://cryptoclarityai.com/crypto-future-value-calculator">
+<meta name="robots" content="index, follow">
+<style>
+:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#090d18;color:#eef3ff;line-height:1.55}
+a{color:#77e4ee}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #77e4ee;outline-offset:3px}
+header,main,footer{width:min(100% - 32px,1080px);margin-inline:auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid #303950}
+.brand{font-size:1.12rem;font-weight:800;color:#fff;text-decoration:none;letter-spacing:.01em}
+nav{display:flex;gap:18px;flex-wrap:wrap;font-size:.94rem}
+main{padding:48px 0 72px}.eyebrow{color:#93dfe7;text-transform:uppercase;font-size:.77rem;letter-spacing:.12em;font-weight:750}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.08;letter-spacing:-.035em;max-width:840px;margin:12px 0 18px}
+h2{font-size:1.5rem;line-height:1.2;margin:0 0 12px}
+.lead{font-size:1.1rem;max-width:760px;color:#d0d9ed}
+.note{color:#c4cee3}.grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:24px;margin-top:34px}
+.card{background:#151b2b;border:1px solid #38435d;border-radius:18px;padding:26px;min-width:0;box-shadow:0 10px 34px #0002}
+label{display:block;font-weight:650;margin:0 0 7px}
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+input{display:block;width:100%;font:inherit;background:#0c1220;color:#fff;border:1px solid #64728f;border-radius:9px;padding:12px 13px;min-height:48px}
+small{display:block;color:#b9c6df;margin-top:5px}
+button,.button{display:inline-block;background:#a291ff;color:#0a0d19;border:0;border-radius:10px;padding:13px 19px;font:inherit;font-weight:750;cursor:pointer;text-decoration:none}
+button:hover,.button:hover{background:#baaeff}.button.secondary{background:#102b35;color:#9ceff4;border:1px solid #478590}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+#result{margin-top:22px;border-top:1px solid #38435d;padding-top:18px}
+.value{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:800;color:#9ceff4;line-height:1.2}
+.error{color:#ffc7c7}.fine{font-size:.87rem;color:#b9c6df}.bullets{padding-left:20px}.bullets li{margin-bottom:10px}
+.callout{margin-top:28px;padding:24px;border-radius:16px;background:#17213a;border:1px solid #6370a7}
+footer{border-top:1px solid #303950;padding:24px 0 40px;color:#b9c6df;font-size:.88rem}
+footer a{margin-right:15px}
+@media(max-width:760px){main{padding-top:34px}.grid{grid-template-columns:1fr}.card{padding:20px}}
+@media(max-width:480px){.formgrid{grid-template-columns:1fr}nav{gap:10px 15px}header{padding:16px 0}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="https://cryptoclarityai.com/">Crypto Clarity AI</a><nav aria-label="Main navigation"><a href="https://cryptoclarityai.com/">Home</a><a href="https://app.cryptoclarityai.com/demo?ref=future-value-page">Free risk check</a><a href="https://cryptoclarityai.com/example-portfolio-report">Example report</a><a href="https://cryptoclarityai.com/pricing">Pricing</a></nav></header>
+<main id="main">
+<p class="eyebrow">Illustrative tool · no price forecast</p>
+<h1>What could your crypto portfolio be worth under your assumptions?</h1>
+<p class="lead">Enter a starting value, a monthly contribution, a time period and an annual change you choose. This calculator shows the arithmetic of that assumption. It does not use coin prices, predict returns or tell you what to buy.</p>
+<div class="grid">
+<section class="card" aria-labelledby="calculator-title">
+<h2 id="calculator-title">Try a hypothetical scenario</h2>
+<form id="calculator" novalidate>
+<div class="formgrid">
+<div><label for="starting">Starting portfolio value (USD)</label><input id="starting" name="starting" type="number" min="0" max="1000000000" step="0.01" inputmode="decimal" required placeholder="Enter your current value"></div>
+<div><label for="monthly">Monthly contribution (USD)</label><input id="monthly" name="monthly" type="number" min="0" max="10000000" step="0.01" inputmode="decimal" required placeholder="Enter 0 if none"></div>
+<div><label for="years">Years</label><input id="years" name="years" type="number" min="1" max="30" step="1" inputmode="numeric" required placeholder="1 to 30"></div>
+<div><label for="rate">Assumed annual change (%)</label><input id="rate" name="rate" type="number" min="-90" max="100" step="0.1" inputmode="decimal" required placeholder="Your assumption"><small>Negative, zero and positive values are allowed.</small></div>
+</div>
+<div class="actions"><button type="submit">Calculate scenario</button></div>
+</form>
+<div id="result" role="status" aria-live="polite" hidden></div>
+</section>
+<aside class="card" aria-labelledby="meaning-title">
+<h2 id="meaning-title">What this number can and cannot say</h2>
+<ul class="bullets">
+<li>It combines your starting value with contributions made at the end of each month.</li>
+<li>It treats your assumed annual change as steady and compounds it monthly. Real crypto prices do not behave that way.</li>
+<li>It excludes fees, taxes, staking rewards, inflation and the timing of actual market moves.</li>
+<li>A positive result is not a forecast or a promise. A negative assumption can reduce the total below what you put in.</li>
+</ul>
+<p class="fine">The values you enter are calculated in this browser page. This form does not submit them to Crypto Clarity AI. Normal page requests can still be logged by the hosting service.</p>
+</aside>
+</div>
+<section class="callout">
+<h2>Before projecting upside, check the risk you hold today.</h2>
+<p>The free Crypto Clarity AI check uses up to three supported coins to show a portfolio health score and concentration finding. The $12 one-time report covers four to 25 supported coins with wider coin and category allocation and modeled downside. The paid report is a risk analysis, not this future-value projection.</p>
+<div class="actions"><a class="button" href="https://app.cryptoclarityai.com/demo?ref=future-value-page">Run the free risk check</a><a class="button secondary" href="https://cryptoclarityai.com/pricing">See what $12 adds</a></div>
+</section>
+</main>
+<footer><p>Crypto Clarity AI · Educational scenarios, not financial advice.</p><a href="https://cryptoclarityai.com/privacy">Privacy</a><a href="https://cryptoclarityai.com/terms">Terms</a><a href="https://app.cryptoclarityai.com/access">Already paid? Open your report</a></footer>
+<script>
+(function(){
+const form=document.getElementById("calculator"),result=document.getElementById("result");
+const money=new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2});
+form.addEventListener("submit",function(event){
+event.preventDefault();
+const initial=Number(form.starting.value),contribution=Number(form.monthly.value),years=Number(form.years.value),annual=Number(form.rate.value);
+result.hidden=false;
+if(!form.checkValidity()||![initial,contribution,years,annual].every(Number.isFinite)||initial<0||initial>1e9||contribution<0||contribution>1e7||!Number.isInteger(years)||years<1||years>30||annual< -90||annual>100){
+result.innerHTML='<p class="error">Enter a starting value and contribution of zero or more, 1–30 whole years, and an assumed annual change from −90% to 100%.</p>';return;
+}
+const months=years*12,monthlyRate=Math.pow(1+annual/100,1/12)-1,growth=Math.pow(1+monthlyRate,months);
+const future=initial*growth+(Math.abs(monthlyRate)<1e-12?contribution*months:contribution*(growth-1)/monthlyRate);
+if(!Number.isFinite(future)){result.innerHTML='<p class="error">That scenario cannot be calculated. Try smaller inputs.</p>';return;}
+const contributed=initial+contribution*months;
+result.innerHTML='<p class="fine">Hypothetical value after '+years+' '+(years===1?'year':'years')+'</p><div class="value">'+money.format(future)+'</div><p>You would put in '+money.format(contributed)+'. The difference under your assumption is '+money.format(future-contributed)+'.</p><p class="fine">This assumes the same annual change every year and end-of-month contributions. It is not a prediction.</p>';
+});
+})();
+</script>
+</body></html>

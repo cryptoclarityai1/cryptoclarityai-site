@@ -24,6 +24,10 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/crypto-future-value-calculator",
+      "destination": "/future-value.html"
+    },
+    {
       "source": "/:path*",
       "destination": "https://cryptoclarityai-live.lovable.app/:path*"
     }
