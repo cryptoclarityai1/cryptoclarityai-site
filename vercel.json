@@ -32,6 +32,10 @@
       "destination": "/scenario-analysis.html"
     },
     {
+      "source": "/crypto-dca-staking-calculator",
+      "destination": "/dca-staking.html"
+    },
+    {
       "source": "/:path*",
       "destination": "https://cryptoclarityai-live.lovable.app/:path*"
     }
