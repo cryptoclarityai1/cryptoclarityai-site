@@ -1,5 +1,12 @@
 {
   "version": 2,
+  "redirects": [
+    {
+      "source": "/crypto-portfolio-rebalancing",
+      "destination": "/portfolio-rebalancing",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/:path*",
