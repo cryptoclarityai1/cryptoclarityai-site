@@ -5,6 +5,11 @@
       "source": "/crypto-portfolio-rebalancing",
       "destination": "/portfolio-rebalancing",
       "permanent": false
+    },
+    {
+      "source": "/crypto-diversification-calculator",
+      "destination": "/crypto-portfolio-risk-calculator",
+      "permanent": false
     }
   ],
   "rewrites": [
