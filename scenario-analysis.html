@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crypto Portfolio Scenario Calculator | Crypto Clarity AI</title>
+<meta name="description" content="Model a simple downside scenario using your own portfolio value, largest holding and assumed decline. Then check your real concentration free.">
+<link rel="canonical" href="https://cryptoclarityai.com/crypto-scenario-analysis"><meta name="robots" content="index, follow">
+<style>
+:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}*{box-sizing:border-box}
+body{margin:0;background:#090d18;color:#eef3ff;line-height:1.55}a{color:#8de7ed}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #8de7ed;outline-offset:3px}
+header,main,footer{width:min(100% - 32px,1080px);margin-inline:auto}header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid #303950}
+.brand{font-size:1.12rem;font-weight:800;color:#fff;text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:10px 18px}main{padding:46px 0 70px}
+.eyebrow{color:#9ae5e9;text-transform:uppercase;font-size:.78rem;letter-spacing:.12em;font-weight:750}h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.08;letter-spacing:-.03em;max-width:800px;margin:12px 0 18px}h2{line-height:1.2;margin:0 0 12px}p{max-width:750px}.lead{font-size:1.1rem;color:#d3dcef}.grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:24px;margin:32px 0}.card{background:#151b2b;border:1px solid #38435d;border-radius:18px;padding:24px;min-width:0}.formgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}label{display:block;font-weight:650;margin:0 0 7px}input{display:block;width:100%;font:inherit;background:#0c1220;color:#fff;border:1px solid #64728f;border-radius:9px;padding:12px;min-height:48px}button,.button{display:inline-block;background:#a291ff;color:#0a0d19;border:0;border-radius:10px;padding:13px 18px;font:inherit;font-weight:750;cursor:pointer;text-decoration:none}.button.secondary{background:#102b35;color:#9ceff4;border:1px solid #478590}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.fine{font-size:.88rem;color:#c5cee2}.result{margin-top:20px;border-top:1px solid #38435d;padding-top:17px}.value{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:800;color:#9ceff4}.error{color:#ffc7c7}.callout{background:#17213a;border:1px solid #6370a7;border-radius:16px;padding:24px;margin-top:28px}footer{border-top:1px solid #303950;padding:24px 0 40px;color:#bdc8db}footer a{margin-right:16px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}main{padding-top:32px}.card{padding:20px}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="https://cryptoclarityai.com/">Crypto Clarity AI</a><nav aria-label="Main navigation"><a href="https://cryptoclarityai.com/">Home</a><a href="https://app.cryptoclarityai.com/demo?ref=scenario-analysis">Free risk check</a><a href="https://cryptoclarityai.com/example-portfolio-report">Example report</a><a href="https://cryptoclarityai.com/pricing">Pricing</a></nav></header>
+<main><p class="eyebrow">Simple what-if · no price prediction</p><h1>How much could concentration hurt in a decline?</h1>
+<p class="lead">Use your own assumptions to compare two different losses: your largest coin falls while the rest stay flat, or every holding falls by the same percentage. These are arithmetic examples, not forecasts of what crypto will do.</p>
+<div class="grid"><section class="card" aria-labelledby="calc-title"><h2 id="calc-title">Try a downside scenario</h2>
+<form id="calculator" novalidate><div class="formgrid">
+<div><label for="value">Portfolio value (USD)</label><input id="value" type="number" inputmode="decimal" min="1" max="1000000000" step="0.01" value="50000" required></div>
+<div><label for="weight">Largest coin's share (%)</label><input id="weight" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="40" required></div>
+<div><label for="decline">Assumed decline (%)</label><input id="decline" type="number" inputmode="decimal" min="0" max="100" step="0.1" value="20" required></div>
+</div><div class="actions"><button type="submit">Compare losses</button></div></form>
+<div id="result" class="result" role="status" aria-live="polite" hidden></div>
+<p class="fine">This form calculates in your browser. It does not submit the values you enter. Normal page requests may still be logged by the hosting service.</p></section>
+<aside class="card"><h2>What the result means</h2><p>If one coin is 40% of a $50,000 portfolio, that position is worth $20,000. A hypothetical 20% fall in that coin alone would mean a $4,000 loss for the portfolio, or 8%.</p><p>If every holding fell 20%, the same $50,000 portfolio would lose $10,000. Real holdings can move by different amounts; this page does not model that or predict correlations.</p><p class="fine">It does not include fees, taxes, liquidity or any recommendation to trade.</p></aside></div>
+<section class="callout"><h2>Check your own holdings</h2><p>The live free risk check accepts up to three supported coins and shows a useful health and concentration result. If you hold four or more supported coins, the $12 one-time report can include up to 25 in one analysis with coin and category allocation and modeled losses. It is a risk report, not a price tracker or a forecast.</p><div class="actions"><a class="button" href="https://app.cryptoclarityai.com/demo?ref=scenario-analysis">Run the free risk check</a><a class="button secondary" href="https://cryptoclarityai.com/pricing">See the $12 report</a></div></section>
+</main><footer>Crypto Clarity AI · Educational examples only, not financial advice.<p><a href="https://cryptoclarityai.com/privacy">Privacy</a><a href="https://cryptoclarityai.com/terms">Terms</a><a href="https://cryptoclarityai.com/refunds">Refunds</a></p></footer>
+<script>
+const form=document.getElementById('calculator'),result=document.getElementById('result');
+form.addEventListener('submit',event=>{event.preventDefault();const value=Number(document.getElementById('value').value),weight=Number(document.getElementById('weight').value),decline=Number(document.getElementById('decline').value);result.hidden=false;
+if(!Number.isFinite(value)||value<=0||value>1e9||!Number.isFinite(weight)||weight<0||weight>100||!Number.isFinite(decline)||decline<0||decline>100){result.innerHTML='<p class="error">Enter a value above $0 and percentages from 0 to 100.</p>';return}
+const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(n),single=value*weight/100*decline/100,all=value*decline/100;
+result.replaceChildren();for(const [heading,loss,share] of [['If only your largest coin falls',single,weight*decline/100],['If every holding falls equally',all,decline]]){const block=document.createElement('div');const title=document.createElement('h3');title.textContent=heading;const amount=document.createElement('div');amount.className='value';amount.textContent=money(loss)+' loss';const detail=document.createElement('p');detail.textContent=share.toFixed(1)+'% of your starting portfolio; remaining value '+money(value-loss)+'.';block.append(title,amount,detail);result.append(block)}});
+</script>
+</body></html>
