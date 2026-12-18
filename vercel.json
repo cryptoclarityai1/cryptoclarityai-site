@@ -10,6 +10,16 @@
       "source": "/crypto-diversification-calculator",
       "destination": "/crypto-portfolio-risk-calculator",
       "permanent": false
+    },
+    {
+      "source": "/scam-check/snx",
+      "destination": "/scam-check",
+      "permanent": false
+    },
+    {
+      "source": "/scam-check/matic",
+      "destination": "/scam-check",
+      "permanent": false
     }
   ],
   "rewrites": [
