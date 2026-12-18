@@ -32,8 +32,23 @@
       "destination": "/scenario-analysis.html"
     },
     {
+      "source": "/sitemap.xml",
+      "destination": "/ccai-canonical-sitemap.xml"
+    },
+    {
       "source": "/:path*",
       "destination": "https://cryptoclarityai-live.lovable.app/:path*"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
+      ]
     }
   ]
 }
