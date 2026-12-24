@@ -42,6 +42,10 @@
       "destination": "/scenario-analysis.html"
     },
     {
+      "source": "/robots.txt",
+      "destination": "/ccai-canonical-robots.txt"
+    },
+    {
       "source": "/sitemap.xml",
       "destination": "/ccai-canonical-sitemap.xml"
     },
@@ -57,6 +61,15 @@
         {
           "key": "Content-Type",
           "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
         }
       ]
     }
