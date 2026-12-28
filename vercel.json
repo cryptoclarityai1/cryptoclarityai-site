@@ -34,6 +34,26 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/altcoin-portfolio-risk",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/altcoin-portfolio-risk.html"
+    },
+    {
+      "source": "/bitcoin-allocation-risk",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/bitcoin-allocation-risk.html"
+    },
+    {
       "source": "/crypto-tax-by-state",
       "has": [
         {
