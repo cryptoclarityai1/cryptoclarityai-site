@@ -34,6 +34,16 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/crypto-tax-by-state",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-tax-by-state.html"
+    },
+    {
       "source": "/crypto-portfolio-rebalancing-calculator",
       "has": [
         {
