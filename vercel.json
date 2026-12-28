@@ -34,6 +34,16 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/12-dimensions",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-12-dimensions.html"
+    },
+    {
       "source": "/privacy",
       "has": [
         {
