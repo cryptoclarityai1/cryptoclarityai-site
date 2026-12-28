@@ -34,6 +34,36 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/blog/how-to-rebalance-crypto-portfolio",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-how-to-rebalance-crypto-portfolio.html"
+    },
+    {
+      "source": "/blog/free-crypto-portfolio-risk-check",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-free-crypto-portfolio-risk-check.html"
+    },
+    {
+      "source": "/methodology",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-methodology.html"
+    },
+    {
       "source": "/faq",
       "has": [
         {
