@@ -34,6 +34,46 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/faq",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-faq.html"
+    },
+    {
+      "source": "/tools",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-tools.html"
+    },
+    {
+      "source": "/blog",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-blog.html"
+    },
+    {
+      "source": "/blog/what-to-do-when-crypto-is-crashing",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-what-to-do-when-crypto-is-crashing.html"
+    },
+    {
       "source": "/blog/crypto-crash-how-much-could-you-lose",
       "has": [
         {
