@@ -34,6 +34,16 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/blog/crypto-crash-how-much-could-you-lose",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-crash-how-much-could-you-lose.html"
+    },
+    {
       "source": "/altcoin-portfolio-risk",
       "has": [
         {
