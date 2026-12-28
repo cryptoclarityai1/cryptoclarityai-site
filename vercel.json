@@ -44,6 +44,56 @@
       "destination": "/crypto-portfolio-rebalancing-calculator.html"
     },
     {
+      "source": "/crypto-tax-california",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-tax-california.html"
+    },
+    {
+      "source": "/crypto-tax-maryland",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-tax-maryland.html"
+    },
+    {
+      "source": "/crypto-tax-massachusetts",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-tax-massachusetts.html"
+    },
+    {
+      "source": "/crypto-tax-mississippi",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-tax-mississippi.html"
+    },
+    {
+      "source": "/crypto-tax-spokane-washington",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-tax-spokane-washington.html"
+    },
+    {
       "source": "/crypto-future-value-calculator",
       "destination": "/future-value.html"
     },
