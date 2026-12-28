@@ -34,6 +34,16 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/insightfolio-alternative-for-crypto",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-insightfolio-alternative.html"
+    },
+    {
       "source": "/12-dimensions",
       "has": [
         {
