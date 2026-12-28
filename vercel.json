@@ -20,6 +20,50 @@
       "source": "/scam-check/matic",
       "destination": "/scam-check",
       "permanent": false
+    },
+    {
+      "source": "/guides/crypto-concentration-risk",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-concentration-risk",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-much-bitcoin-should-be-in-your-portfolio",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/bitcoin-allocation-risk",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-to-check-crypto-portfolio-risk",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/blog/free-crypto-portfolio-risk-check",
+      "permanent": true
+    },
+    {
+      "source": "/product",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/how-it-works",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -32,6 +76,26 @@
         }
       ],
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
+    },
+    {
+      "source": "/crypto-concentration-risk",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-concentration-risk-guide.html"
+    },
+    {
+      "source": "/guides/crypto-portfolio-health-score",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-health-score-guide.html"
     },
     {
       "source": "/insightfolio-alternative-for-crypto",
