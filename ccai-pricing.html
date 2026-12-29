@@ -67,10 +67,11 @@ const fb=exact('utm_source','facebook')&&exact('utm_medium','organic_social')&&e
 const yt=exact('utm_source','youtube')&&exact('utm_medium','organic_social')&&exact('utm_campaign','channel_report_20261218');
 const poll=exact('utm_source','youtube')&&exact('utm_medium','organic_social')&&exact('utm_campaign','pricing_research_20261228');
 const example=exact('ref','example_report')&&exact('ccai_offer','report_first_20261229');
-if(!fb&&!yt&&!poll&&!example)return;
+let named=null;try{if(!navigator.globalPrivacyControl&&navigator.doNotTrack!=='1'&&window.doNotTrack!=='1'&&localStorage.getItem('ccai_marketing_analytics_preference_v1')==='granted'&&exact('ref','example_report'))named=['year_end_report_first_20261229','year_end_tax_report_20261229'].find(c=>exact('ccai_offer',c));}catch{}
+if(!fb&&!yt&&!poll&&!example&&!named)return;
 for(const a of document.querySelectorAll('a[href="https://buy.stripe.com/9B6aEZeB8blA3Ixc6z08g07?client_reference_id=ccai_pricing_direct_20261128"]')){
 const next=new URL(a.href);
-next.searchParams.set('client_reference_id',example?'ccai_report_first_20261229':fb?'ccai_fb_example_20261217':poll?'ccai_yt_pricing_research_20261228':'ccai_yt_channel_report_20261218');
+next.searchParams.set('client_reference_id',named?'ccai_'+named:example?'ccai_report_first_20261229':fb?'ccai_fb_example_20261217':poll?'ccai_yt_pricing_research_20261228':'ccai_yt_channel_report_20261218');
 a.href=next.href;
 }
 }catch{}})();
@@ -97,10 +98,11 @@ a.href=next.href;
   var q=new URLSearchParams(w.location.search);
   var exact=function(k,v){return q.getAll(k).length===1&&q.get(k)===v;};
   var source=configs.find(c=>exact("utm_source",c[0])&&exact("utm_medium",c[1])&&exact("utm_campaign",c[2]));
+  var named=exact("ref","example_report")?["year_end_report_first_20261229","year_end_tax_report_20261229"].find(c=>exact("ccai_offer",c)):null;
   var example=exact("ref","example_report")&&exact("ccai_offer","report_first_20261229");
   var tools=exact("ref","tools")&&exact("ccai_offer","tools_intent_20261229");
-  var channel=example?"example_report":tools?"tools":source?source[3]:["utm_source","utm_medium","utm_campaign"].some(k=>q.has(k))?"other":"direct";
-  function send(event){if(!allowed()||!start)return;w.gtag("event",event,{send_to:id,page_location:page,page_referrer:"",channel:channel,...(example?{ccai_campaign:"report_first_20261229"}:tools?{ccai_campaign:"tools_intent_20261229"}:{})});}
+  var channel=named?"youtube":example?"example_report":tools?"tools":source?source[3]:["utm_source","utm_medium","utm_campaign"].some(k=>q.has(k))?"other":"direct";
+  function send(event){if(!allowed()||!start)return;w.gtag("event",event,{send_to:id,page_location:page,page_referrer:"",channel:channel,...(named?{ccai_campaign:named}:example?{ccai_campaign:"report_first_20261229"}:tools?{ccai_campaign:"tools_intent_20261229"}:{})});}
   function enable(){
     if(start||!allowed())return;
     start=true;w["ga-disable-"+id]=false;w.dataLayer=w.dataLayer||[];
@@ -111,8 +113,17 @@ a.href=next.href;
     var script=d.createElement("script");script.async=true;script.src="https://www.googletagmanager.com/gtag/js?id="+id;d.head.append(script);
     send("page_view");
     if(tools)send("tools_pricing_arrived");
+    if(named){
+      d.querySelectorAll('a[href^="https://buy.stripe.com/9B6aEZeB8blA3Ixc6z08g07"]').forEach(a=>{
+        var u=new URL(a.href);if(u.origin==="https://buy.stripe.com"&&u.pathname==="/9B6aEZeB8blA3Ixc6z08g07"){u.searchParams.set("client_reference_id","ccai_"+named);a.href=u.href;}
+      });
+      send(named==="year_end_tax_report_20261229"?"yt_tax_pricing_arrived":"yt_risk_pricing_arrived");
+    }
   }
   function disable(){
+    if(named)d.querySelectorAll('a[href^="https://buy.stripe.com/9B6aEZeB8blA3Ixc6z08g07"]').forEach(a=>{
+      var u=new URL(a.href);if(u.searchParams.get("client_reference_id")==="ccai_"+named){u.searchParams.set("client_reference_id","ccai_pricing_direct_20261128");a.href=u.href;}
+    });
     w["ga-disable-"+id]=true;
     if(start){w.location.reload();}
   }
