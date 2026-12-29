@@ -78,6 +78,26 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/blog/should-i-sell-my-crypto-now-or-hold",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-sell-or-hold-guide.html"
+    },
+    {
+      "source": "/blog/how-to-protect-your-crypto-in-a-crash",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-crash-protection-guide.html"
+    },
+    {
       "source": "/crypto-portfolio-risk-analysis",
       "has": [
         {
