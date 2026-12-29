@@ -66,10 +66,11 @@ const exact=(key,value)=>q.getAll(key).length===1&&q.get(key)===value;
 const fb=exact('utm_source','facebook')&&exact('utm_medium','organic_social')&&exact('utm_campaign','paid_example_20261217');
 const yt=exact('utm_source','youtube')&&exact('utm_medium','organic_social')&&exact('utm_campaign','channel_report_20261218');
 const poll=exact('utm_source','youtube')&&exact('utm_medium','organic_social')&&exact('utm_campaign','pricing_research_20261228');
-if(!fb&&!yt&&!poll)return;
+const example=exact('ref','example_report')&&exact('ccai_offer','report_first_20261229');
+if(!fb&&!yt&&!poll&&!example)return;
 for(const a of document.querySelectorAll('a[href="https://buy.stripe.com/9B6aEZeB8blA3Ixc6z08g07?client_reference_id=ccai_pricing_direct_20261128"]')){
 const next=new URL(a.href);
-next.searchParams.set('client_reference_id',fb?'ccai_fb_example_20261217':poll?'ccai_yt_pricing_research_20261228':'ccai_yt_channel_report_20261218');
+next.searchParams.set('client_reference_id',example?'ccai_report_first_20261229':fb?'ccai_fb_example_20261217':poll?'ccai_yt_pricing_research_20261228':'ccai_yt_channel_report_20261218');
 a.href=next.href;
 }
 }catch{}})();
@@ -96,8 +97,9 @@ a.href=next.href;
   var q=new URLSearchParams(w.location.search);
   var exact=function(k,v){return q.getAll(k).length===1&&q.get(k)===v;};
   var source=configs.find(c=>exact("utm_source",c[0])&&exact("utm_medium",c[1])&&exact("utm_campaign",c[2]));
-  var channel=source?source[3]:["utm_source","utm_medium","utm_campaign"].some(k=>q.has(k))?"other":"direct";
-  function send(event){if(!allowed()||!start)return;w.gtag("event",event,{send_to:id,page_location:page,page_referrer:"",channel:channel});}
+  var example=exact("ref","example_report")&&exact("ccai_offer","report_first_20261229");
+  var channel=example?"example_report":source?source[3]:["utm_source","utm_medium","utm_campaign"].some(k=>q.has(k))?"other":"direct";
+  function send(event){if(!allowed()||!start)return;w.gtag("event",event,{send_to:id,page_location:page,page_referrer:"",channel:channel,...(example?{ccai_campaign:"report_first_20261229"}:{})});}
   function enable(){
     if(start||!allowed())return;
     start=true;w["ga-disable-"+id]=false;w.dataLayer=w.dataLayer||[];
@@ -125,7 +127,7 @@ a.href=next.href;
     var u;try{u=new URL(a.href);}catch(e){return;}
     if(u.origin!=="https://app.cryptoclarityai.com"||u.pathname!=="/demo")return;
     // Keep the exact existing destination; forward only independently known, bounded campaign labels.
-    if(source){u.searchParams.set("utm_source",source[0]);u.searchParams.set("utm_medium",source[1]);u.searchParams.set("utm_campaign",source[2]);a.href=u.href;}
+    if(source){u.searchParams.set("utm_source",source[0]);u.searchParams.set("utm_medium",source[1]);u.searchParams.set("utm_campaign",source[2]);a.href=u.href;} if(example){u.searchParams.set("ref","example_report");a.href=u.href;}
     a.addEventListener("click",function(){if(!allowed()||!start||demoSeen.has(a))return;demoSeen.add(a);send("demo_cta_click");});
   });
   d.querySelectorAll('a[href^="https://buy.stripe.com/9B6aEZeB8blA3Ixc6z08g07"]').forEach(function(a){
