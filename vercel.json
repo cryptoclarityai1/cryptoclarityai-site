@@ -78,6 +78,16 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/blog/too-much-solana-in-portfolio",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-solana-exposure-guide.html"
+    },
+    {
       "source": "/crypto-concentration-risk",
       "has": [
         {
