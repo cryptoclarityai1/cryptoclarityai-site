@@ -78,6 +78,26 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/crypto-tax-north-carolina",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-tax-north-carolina.html"
+    },
+    {
+      "source": "/crypto-tax-florida",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-tax-florida.html"
+    },
+    {
       "source": "/blog/should-i-sell-my-crypto-now-or-hold",
       "has": [
         {
