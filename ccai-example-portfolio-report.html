@@ -358,8 +358,20 @@
   function privacyBlocked(){return w.navigator.globalPrivacyControl===true||w.navigator.doNotTrack==="1"||w.doNotTrack==="1";}
   function allowed(){try{return !inactive&&!privacyBlocked()&&w.localStorage.getItem(key)==="granted";}catch(e){return false;}}
   function refreshStatus(){status.textContent=privacyBlocked()?"Optional analytics off (browser privacy setting).":allowed()?"Optional analytics on.":"Optional analytics off.";allowBtn.disabled=privacyBlocked();}
+  var q=new URLSearchParams(w.location.search);
+  var exact=(k,v)=>q.getAll(k).length===1&&q.get(k)===v;
+  var campaigns=["year_end_report_first_20261229","year_end_tax_report_20261229"];
+  var named=exact("utm_source","youtube")&&exact("utm_medium","organic_social")?campaigns.find(c=>exact("utm_campaign",c)):null;
+  function syncLinks(){
+    d.querySelectorAll('a[href]').forEach(a=>{
+      var u;try{u=new URL(a.href);}catch(_){return;}
+      if(u.origin!=="https://cryptoclarityai.com"||u.pathname!=="/pricing"||u.searchParams.get("ref")!=="example_report")return;
+      u.searchParams.set("ccai_offer",allowed()&&named?named:"report_first_20261229");
+      a.href=u.href;
+    });
+  }
   var choiceSeen=new Set();
-  function send(event){if(!allowed()||!start)return;w.gtag("event",event,{send_to:id,page_location:page,page_referrer:"",channel:"example_report",ccai_campaign:"report_first_20261229"});}
+  function send(event){if(!allowed()||!start)return;w.gtag("event",event,{send_to:id,page_location:page,page_referrer:"",channel:named?"youtube":"example_report",ccai_campaign:named||"report_first_20261229"});}
   function enable(){
     if(start||!allowed())return;
     start=true;w["ga-disable-"+id]=false;w.dataLayer=w.dataLayer||[];
@@ -369,6 +381,7 @@
     w.gtag("config",id,{send_page_view:false,page_location:page,page_referrer:"",allow_google_signals:false,allow_ad_personalization_signals:false});
     var script=d.createElement("script");script.async=true;script.src="https://www.googletagmanager.com/gtag/js?id="+id;d.head.append(script);
     send("page_view");
+    if(named)send(named==="year_end_tax_report_20261229"?"yt_tax_report_arrived":"yt_risk_report_arrived");
   }
   function disable(){
     w["ga-disable-"+id]=true;
@@ -378,11 +391,11 @@
     inactive=value!=="granted"||privacyBlocked();
     try {w.localStorage.setItem(key,inactive?"denied":"granted");} catch(e){inactive=true;}
     if(allowed())enable();else disable();
-    refreshStatus();
+    syncLinks();refreshStatus();
   }
   allowBtn.addEventListener("click",function(){choose("granted");});
   denyBtn.addEventListener("click",function(){choose("denied");});
-  w.addEventListener("storage",function(e){if(e.key!==key)return;inactive=false;if(allowed())enable();else disable();refreshStatus();});
+  w.addEventListener("storage",function(e){if(e.key!==key)return;inactive=false;if(allowed())enable();else disable();syncLinks();refreshStatus();});
   d.addEventListener("click",function(e){
     var a=e.target&&e.target.closest&&e.target.closest("a[href]");if(!a)return;
     var u;try{u=new URL(a.href);}catch(_){return;}
@@ -390,5 +403,5 @@
     if(!kind||!allowed()||!start||choiceSeen.has(kind))return;
     choiceSeen.add(kind);send("example_report_"+kind+"_clicked");
   });
-  if(allowed())enable();else w["ga-disable-"+id]=true;refreshStatus();
+  if(allowed())enable();else w["ga-disable-"+id]=true;syncLinks();refreshStatus();
 })(window,document);</script></body></html>
