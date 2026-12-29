@@ -78,6 +78,26 @@
       "destination": "https://onlxiplhpprjgolizibj.supabase.co/functions/v1/ccai-live"
     },
     {
+      "source": "/crypto-tax-west-virginia",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-tax-west-virginia.html"
+    },
+    {
+      "source": "/crypto-tax-fort-worth-texas",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/crypto-tax-fort-worth-texas.html"
+    },
+    {
       "source": "/blog/too-much-solana-in-portfolio",
       "has": [
         {
