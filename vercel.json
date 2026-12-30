@@ -2,6 +2,17 @@
   "version": 2,
   "redirects": [
     {
+      "source": "/guides/crypto-portfolio-health-score",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.cryptoclarityai.com"
+        }
+      ],
+      "destination": "https://cryptoclarityai.com/guides/crypto-portfolio-health-score",
+      "permanent": true
+    },
+    {
       "source": "/scam-check/chz",
       "destination": "/scam-check",
       "permanent": false
