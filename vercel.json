@@ -22,6 +22,11 @@
       "permanent": false
     },
     {
+      "source": "/scam-check/fet",
+      "destination": "/scam-check",
+      "permanent": false
+    },
+    {
       "source": "/guides/crypto-concentration-risk",
       "has": [
         {
