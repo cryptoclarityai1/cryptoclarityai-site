@@ -2,6 +2,41 @@
   "version": 2,
   "redirects": [
     {
+      "source": "/scam-check/chz",
+      "destination": "/scam-check",
+      "permanent": false
+    },
+    {
+      "source": "/scam-check/aave",
+      "destination": "/scam-check",
+      "permanent": false
+    },
+    {
+      "source": "/scam-check/lusd",
+      "destination": "/scam-check",
+      "permanent": false
+    },
+    {
+      "source": "/scam-check/link",
+      "destination": "/scam-check",
+      "permanent": false
+    },
+    {
+      "source": "/scam-check/mog",
+      "destination": "/scam-check",
+      "permanent": false
+    },
+    {
+      "source": "/blog/how-to-check-if-crypto-token-is-scam",
+      "destination": "https://cryptoclarityai.com/blog/how-to-spot-a-crypto-rug-pull-before-it-happens",
+      "permanent": true
+    },
+    {
+      "source": "/risk/2018-style-crash-stress-test",
+      "destination": "https://cryptoclarityai.com/blog/how-to-stress-test-crypto-portfolio",
+      "permanent": false
+    },
+    {
       "source": "/crypto-tax-mississippi",
       "has": [
         {
