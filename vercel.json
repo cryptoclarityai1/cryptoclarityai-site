@@ -106,6 +106,10 @@
   ],
   "rewrites": [
     {
+      "source": "/dot-qa-how-it-works-mobile",
+      "destination": "/dot-qa-how-it-works-mobile.html"
+    },
+    {
       "source": "/how-it-works",
       "destination": "/ccai-how-it-works.html"
     },
@@ -524,6 +528,15 @@
         {
           "key": "Content-Type",
           "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/dot-qa-how-it-works-mobile",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
         }
       ]
     }
