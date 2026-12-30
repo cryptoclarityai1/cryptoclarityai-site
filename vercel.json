@@ -2,6 +2,28 @@
   "version": 2,
   "redirects": [
     {
+      "source": "/crypto-tax-mississippi",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.cryptoclarityai.com"
+        }
+      ],
+      "destination": "https://cryptoclarityai.com/crypto-tax-mississippi",
+      "permanent": true
+    },
+    {
+      "source": "/crypto-tax-spokane-washington",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.cryptoclarityai.com"
+        }
+      ],
+      "destination": "https://cryptoclarityai.com/crypto-tax-spokane-washington",
+      "permanent": true
+    },
+    {
       "source": "/crypto-portfolio-rebalancing",
       "destination": "/portfolio-rebalancing",
       "permanent": false
@@ -455,22 +477,10 @@
     },
     {
       "source": "/crypto-tax-mississippi",
-      "has": [
-        {
-          "type": "host",
-          "value": "cryptoclarityai.com"
-        }
-      ],
       "destination": "/crypto-tax-mississippi.html"
     },
     {
       "source": "/crypto-tax-spokane-washington",
-      "has": [
-        {
-          "type": "host",
-          "value": "cryptoclarityai.com"
-        }
-      ],
       "destination": "/crypto-tax-spokane-washington.html"
     },
     {
