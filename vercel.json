@@ -106,6 +106,10 @@
   ],
   "rewrites": [
     {
+      "source": "/dot-qa-www-tax-mobile",
+      "destination": "/dot-qa-www-tax-mobile.html"
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -520,6 +524,15 @@
         {
           "key": "Content-Type",
           "value": "text/plain; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/dot-qa-www-tax-mobile",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
         }
       ]
     }
