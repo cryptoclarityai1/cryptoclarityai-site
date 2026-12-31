@@ -93,7 +93,8 @@ a.href=next.href;
    ["youtube","organic_social","pricing_research_20261228","youtube"],
    ["demo","product","worked_example","demo"],
    ["rebalancing_guide","internal","rebalance_check","guide"],
-   ["kittylaunch","referral","portfolio_report_example_20261220","kittylaunch"]
+   ["kittylaunch","referral","portfolio_report_example_20261220","kittylaunch"],
+   ["saashub","referral","coinshub_second_opinion_20261230","saashub"]
   ];
   var q=new URLSearchParams(w.location.search);
   var exact=function(k,v){return q.getAll(k).length===1&&q.get(k)===v;};
@@ -102,8 +103,10 @@ a.href=next.href;
   var example=exact("ref","example_report")&&exact("ccai_offer","report_first_20261229");
   var tools=exact("ref","tools")&&exact("ccai_offer","tools_intent_20261229");
   var saas=!named&&!example&&!tools&&exact("utm_source","saashub")&&exact("utm_medium","referral")&&exact("utm_campaign","sentralis_comparison_20261230");
-  var campaign=named||(saas?"sentralis_comparison_20261230":null);
-  var channel=named?"youtube":saas?"saashub":example?"example_report":tools?"tools":source?source[3]:["utm_source","utm_medium","utm_campaign"].some(k=>q.has(k))?"other":"direct";
+  var coins=!named&&!example&&!tools&&!saas&&exact("utm_source","saashub")&&exact("utm_medium","referral")&&exact("utm_campaign","coinshub_second_opinion_20261230");
+  var peer=!named&&!example&&!tools&&!saas&&!coins&&exact("utm_source","peerpush")&&exact("ref","peerpush")&&!q.has("utm_campaign")&&!q.has("utm_medium");
+  var campaign=named||(saas?"sentralis_comparison_20261230":coins?"coinshub_second_opinion_20261230":peer?"peerpush_listing_20261231":null);
+  var channel=named?"youtube":saas||coins?"saashub":peer?"peerpush":example?"example_report":tools?"tools":source?source[3]:["utm_source","utm_medium","utm_campaign"].some(k=>q.has(k))?"other":"direct";
   function send(event){if(!allowed()||!start)return;w.gtag("event",event,{send_to:id,page_location:page,page_referrer:"",channel:channel,...(campaign?{ccai_campaign:campaign}:example?{ccai_campaign:"report_first_20261229"}:tools?{ccai_campaign:"tools_intent_20261229"}:{})});}
   function enable(){
     if(start||!allowed())return;
@@ -119,7 +122,7 @@ a.href=next.href;
       d.querySelectorAll('a[href^="https://buy.stripe.com/9B6aEZeB8blA3Ixc6z08g07"]').forEach(a=>{
         var u=new URL(a.href);if(u.origin==="https://buy.stripe.com"&&u.pathname==="/9B6aEZeB8blA3Ixc6z08g07"){u.searchParams.set("client_reference_id","ccai_"+campaign);a.href=u.href;}
       });
-      send(saas?"saashub_sentralis_pricing_arrived":named==="year_end_tax_report_20261229"?"yt_tax_pricing_arrived":"yt_risk_pricing_arrived");
+      send(saas?"saashub_sentralis_pricing_arrived":coins?"saashub_coinshub_pricing_arrived":peer?"peerpush_pricing_arrived":named==="year_end_tax_report_20261229"?"yt_tax_pricing_arrived":"yt_risk_pricing_arrived");
     }
   }
   function disable(){
