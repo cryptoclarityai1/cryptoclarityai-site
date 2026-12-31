@@ -123,17 +123,6 @@
       "permanent": true
     },
     {
-      "source": "/product",
-      "has": [
-        {
-          "type": "host",
-          "value": "cryptoclarityai.com"
-        }
-      ],
-      "destination": "/how-it-works",
-      "permanent": false
-    },
-    {
       "source": "/rebalancing/strategy-2026",
       "has": [
         {
@@ -146,6 +135,16 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/product",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-how-it-works.html"
+    },
     {
       "source": "/crypto-diversification-calculator",
       "destination": "/ccai-recovered-crypto-portfolio-risk-calculator.html"
