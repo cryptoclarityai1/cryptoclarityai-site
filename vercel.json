@@ -152,6 +152,16 @@
   ],
   "rewrites": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-recovered-home.html"
+    },
+    {
       "source": "/how-it-works",
       "destination": "/ccai-how-it-works.html"
     },
