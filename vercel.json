@@ -156,6 +156,16 @@
       "destination": "/ccai-how-it-works.html"
     },
     {
+      "source": "/advertise",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-advertise.html"
+    },
+    {
       "source": "/:path*",
       "has": [
         {
