@@ -75,11 +75,6 @@
       "permanent": false
     },
     {
-      "source": "/crypto-diversification-calculator",
-      "destination": "/crypto-portfolio-risk-calculator",
-      "permanent": false
-    },
-    {
       "source": "/scam-check/snx",
       "destination": "/scam-check",
       "permanent": false
@@ -151,6 +146,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/crypto-diversification-calculator",
+      "destination": "/ccai-recovered-crypto-portfolio-risk-calculator.html"
+    },
     {
       "source": "/advertise",
       "has": [
