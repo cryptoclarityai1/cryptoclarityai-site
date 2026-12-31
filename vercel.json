@@ -136,6 +136,16 @@
   ],
   "rewrites": [
     {
+      "source": "/crypto-exchange-fee-comparison",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-exchange-fee-comparison.html"
+    },
+    {
       "source": "/product",
       "has": [
         {
