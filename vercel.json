@@ -152,6 +152,76 @@
   ],
   "rewrites": [
     {
+      "source": "/crypto-portfolio-concentration-calculator",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-recovered-crypto-portfolio-concentration-calculator.html"
+    },
+    {
+      "source": "/crypto-portfolio-risk-calculator",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-recovered-crypto-portfolio-risk-calculator.html"
+    },
+    {
+      "source": "/best-crypto-portfolio-analyzer",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-recovered-best-crypto-portfolio-analyzer.html"
+    },
+    {
+      "source": "/crypto-clarity-vs-kubera",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-recovered-crypto-clarity-vs-kubera.html"
+    },
+    {
+      "source": "/crypto-clarity-vs-delta",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-recovered-crypto-clarity-vs-delta.html"
+    },
+    {
+      "source": "/crypto-clarity-vs-cointracker",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-recovered-crypto-clarity-vs-cointracker.html"
+    },
+    {
+      "source": "/crypto-clarity-vs-koinly",
+      "has": [
+        {
+          "type": "host",
+          "value": "cryptoclarityai.com"
+        }
+      ],
+      "destination": "/ccai-recovered-crypto-clarity-vs-koinly.html"
+    },
+    {
       "source": "/advertise",
       "has": [
         {
