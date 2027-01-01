@@ -141,6 +141,10 @@
   ],
   "rewrites": [
     {
+      "source": "/earn",
+      "destination": "/ccai-earn.html"
+    },
+    {
       "source": "/crypto-tax-houston-texas",
       "destination": "/crypto-tax-houston-texas.html"
     },
