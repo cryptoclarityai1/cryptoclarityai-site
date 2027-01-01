@@ -2,6 +2,56 @@
   "version": 2,
   "redirects": [
     {
+      "source": "/blog/crypto-portfolio-concentration-risk",
+      "destination": "https://cryptoclarityai.com/crypto-concentration-risk",
+      "permanent": false
+    },
+    {
+      "source": "/blog/crypto-concentration-risk",
+      "destination": "https://cryptoclarityai.com/crypto-concentration-risk",
+      "permanent": false
+    },
+    {
+      "source": "/blog/btc-heavy-portfolio-risk",
+      "destination": "https://cryptoclarityai.com/bitcoin-allocation-risk",
+      "permanent": false
+    },
+    {
+      "source": "/guides/crypto-portfolio-diversification",
+      "destination": "https://cryptoclarityai.com/blog/why-most-crypto-portfolios-are-not-actually-diversified",
+      "permanent": false
+    },
+    {
+      "source": "/blog/signs-crypto-portfolio-poorly-diversified",
+      "destination": "https://cryptoclarityai.com/blog/why-most-crypto-portfolios-are-not-actually-diversified",
+      "permanent": false
+    },
+    {
+      "source": "/blog/why-checking-crypto-balance-not-enough",
+      "destination": "https://cryptoclarityai.com/blog/what-most-crypto-trackers-miss-about-portfolio-health",
+      "permanent": false
+    },
+    {
+      "source": "/blog/crypto-tracker-vs-risk-analyzer",
+      "destination": "https://cryptoclarityai.com/blog/what-most-crypto-trackers-miss-about-portfolio-health",
+      "permanent": false
+    },
+    {
+      "source": "/blog/crypto-portfolio-crash-test",
+      "destination": "https://cryptoclarityai.com/blog/crypto-crash-how-much-could-you-lose",
+      "permanent": false
+    },
+    {
+      "source": "/blog/crypto-portfolio-audit-checklist",
+      "destination": "https://cryptoclarityai.com/blog/free-crypto-portfolio-risk-check",
+      "permanent": false
+    },
+    {
+      "source": "/blog/crypto-portfolio-risk-analyzer",
+      "destination": "https://cryptoclarityai.com/blog/free-crypto-portfolio-risk-check",
+      "permanent": false
+    },
+    {
       "source": "/tax-helper/bitcoin-tax-calculator",
       "destination": "https://cryptoclarityai.com/tax-helper",
       "permanent": false
