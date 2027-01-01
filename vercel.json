@@ -126,7 +126,7 @@
     },
     {
       "source": "/crypto-portfolio-rebalancing",
-      "destination": "/portfolio-rebalancing",
+      "destination": "https://cryptoclarityai.com/crypto-portfolio-rebalancing-calculator",
       "permanent": false
     },
     {
