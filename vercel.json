@@ -191,6 +191,34 @@
   ],
   "rewrites": [
     {
+      "source": "/crypto-clarity-vs-koinly",
+      "destination": "/ccai-recovered-crypto-clarity-vs-koinly.html"
+    },
+    {
+      "source": "/crypto-clarity-vs-cointracker",
+      "destination": "/ccai-recovered-crypto-clarity-vs-cointracker.html"
+    },
+    {
+      "source": "/crypto-clarity-vs-delta",
+      "destination": "/ccai-recovered-crypto-clarity-vs-delta.html"
+    },
+    {
+      "source": "/crypto-clarity-vs-kubera",
+      "destination": "/ccai-recovered-crypto-clarity-vs-kubera.html"
+    },
+    {
+      "source": "/best-crypto-portfolio-analyzer",
+      "destination": "/ccai-recovered-best-crypto-portfolio-analyzer.html"
+    },
+    {
+      "source": "/crypto-portfolio-risk-calculator",
+      "destination": "/ccai-recovered-crypto-portfolio-risk-calculator.html"
+    },
+    {
+      "source": "/crypto-portfolio-concentration-calculator",
+      "destination": "/ccai-recovered-crypto-portfolio-concentration-calculator.html"
+    },
+    {
       "source": "/earn",
       "destination": "/ccai-earn.html"
     },
