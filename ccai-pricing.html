@@ -104,12 +104,13 @@ a.href=next.href;
   var tools=exact("ref","tools")&&exact("ccai_offer","tools_intent_20261229");
   var saas=!named&&!example&&!tools&&exact("utm_source","saashub")&&exact("utm_medium","referral")&&exact("utm_campaign","sentralis_comparison_20261230");
   var coins=!named&&!example&&!tools&&!saas&&exact("utm_source","saashub")&&exact("utm_medium","referral")&&exact("utm_campaign","coinshub_second_opinion_20261230");
+  var discussion=!named&&!example&&!tools&&!saas&&!coins&&exact("utm_source","saashub")&&exact("utm_medium","referral")&&exact("utm_campaign","listing_discussion_20270101")&&!q.has("ref")&&!q.has("ccai_offer");
   var peer=!named&&!example&&!tools&&!saas&&!coins&&exact("utm_source","peerpush")&&exact("ref","peerpush")&&!q.has("utm_campaign")&&!q.has("utm_medium");
   // Cryptwerk may append the identical source value to its verified directory link. Reject conflicting or repeated extras.
   var cryptValues=q.getAll("utm_source");
   var crypt=!named&&!example&&!tools&&!saas&&!coins&&!peer&&(cryptValues.length===1||cryptValues.length===2)&&cryptValues.every(v=>v==="cryptwerk")&&exact("utm_medium","referral")&&exact("utm_campaign","listing_pricing_20261231")&&!q.has("ref")&&!q.has("ccai_offer");
-  var campaign=named||(saas?"sentralis_comparison_20261230":coins?"coinshub_second_opinion_20261230":peer?"peerpush_listing_20261231":crypt?"cryptwerk_listing_20261231":null);
-  var channel=named?"youtube":saas||coins?"saashub":peer?"peerpush":crypt?"cryptwerk":example?"example_report":tools?"tools":source?source[3]:["utm_source","utm_medium","utm_campaign"].some(k=>q.has(k))?"other":"direct";
+  var campaign=named||(saas?"sentralis_comparison_20261230":coins?"coinshub_second_opinion_20261230":discussion?"listing_discussion_20270101":peer?"peerpush_listing_20261231":crypt?"cryptwerk_listing_20261231":null);
+  var channel=named?"youtube":saas||coins||discussion?"saashub":peer?"peerpush":crypt?"cryptwerk":example?"example_report":tools?"tools":source?source[3]:["utm_source","utm_medium","utm_campaign"].some(k=>q.has(k))?"other":"direct";
   function send(event){if(!allowed()||!start)return;w.gtag("event",event,{send_to:id,page_location:page,page_referrer:"",channel:channel,...(campaign?{ccai_campaign:campaign}:example?{ccai_campaign:"report_first_20261229"}:tools?{ccai_campaign:"tools_intent_20261229"}:{})});}
   function enable(){
     if(start||!allowed())return;
@@ -125,7 +126,7 @@ a.href=next.href;
       d.querySelectorAll('a[href^="https://buy.stripe.com/9B6aEZeB8blA3Ixc6z08g07"]').forEach(a=>{
         var u=new URL(a.href);if(u.origin==="https://buy.stripe.com"&&u.pathname==="/9B6aEZeB8blA3Ixc6z08g07"){u.searchParams.set("client_reference_id","ccai_"+campaign);a.href=u.href;}
       });
-      send(saas?"saashub_sentralis_pricing_arrived":coins?"saashub_coinshub_pricing_arrived":peer?"peerpush_pricing_arrived":crypt?"cryptwerk_pricing_arrived":named==="year_end_tax_report_20261229"?"yt_tax_pricing_arrived":"yt_risk_pricing_arrived");
+      send(saas?"saashub_sentralis_pricing_arrived":coins?"saashub_coinshub_pricing_arrived":discussion?"saashub_discussion_pricing_arrived":peer?"peerpush_pricing_arrived":crypt?"cryptwerk_pricing_arrived":named==="year_end_tax_report_20261229"?"yt_tax_pricing_arrived":"yt_risk_pricing_arrived");
     }
   }
   function disable(){
@@ -148,7 +149,7 @@ a.href=next.href;
     var u;try{u=new URL(a.href);}catch(e){return;}
     if(u.origin!=="https://app.cryptoclarityai.com"||u.pathname!=="/demo")return;
     // Keep the exact existing destination; forward only independently known, bounded campaign labels.
-    if(source){u.searchParams.set("utm_source",source[0]);u.searchParams.set("utm_medium",source[1]);u.searchParams.set("utm_campaign",source[2]);a.href=u.href;} if(crypt){u.searchParams.set("utm_source","cryptwerk");u.searchParams.set("utm_medium","referral");u.searchParams.set("utm_campaign","listing_pricing_20261231");u.searchParams.set("ref","cryptwerk");a.href=u.href;} if(example){u.searchParams.set("ref","example_report");a.href=u.href;}
+    if(source){u.searchParams.set("utm_source",source[0]);u.searchParams.set("utm_medium",source[1]);u.searchParams.set("utm_campaign",source[2]);a.href=u.href;} if(saas||coins||discussion){u.searchParams.set("utm_source","saashub");u.searchParams.set("utm_medium","referral");u.searchParams.set("utm_campaign",campaign);u.searchParams.set("ref","saashub");a.href=u.href;} if(crypt){u.searchParams.set("utm_source","cryptwerk");u.searchParams.set("utm_medium","referral");u.searchParams.set("utm_campaign","listing_pricing_20261231");u.searchParams.set("ref","cryptwerk");a.href=u.href;} if(example){u.searchParams.set("ref","example_report");a.href=u.href;}
     a.addEventListener("click",function(){if(!allowed()||!start||demoSeen.has(a))return;demoSeen.add(a);send("demo_cta_click");});
   });
   d.querySelectorAll('a[href^="https://buy.stripe.com/9B6aEZeB8blA3Ixc6z08g07"]').forEach(function(a){
