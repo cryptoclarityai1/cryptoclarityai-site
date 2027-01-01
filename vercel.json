@@ -191,6 +191,14 @@
   ],
   "rewrites": [
     {
+      "source": "/terms",
+      "destination": "/ccai-terms.html"
+    },
+    {
+      "source": "/crypto-stress-test",
+      "destination": "/ccai-stress-test.html"
+    },
+    {
       "source": "/crypto-clarity-vs-koinly",
       "destination": "/ccai-recovered-crypto-clarity-vs-koinly.html"
     },
