@@ -2,6 +2,11 @@
   "version": 2,
   "redirects": [
     {
+      "source": "/tax-helper/bitcoin-tax-calculator",
+      "destination": "https://cryptoclarityai.com/tax-helper",
+      "permanent": false
+    },
+    {
       "source": "/guides/crypto-portfolio-health-score",
       "has": [
         {
@@ -135,6 +140,10 @@
     }
   ],
   "rewrites": [
+    {
+      "source": "/crypto-tax-houston-texas",
+      "destination": "/crypto-tax-houston-texas.html"
+    },
     {
       "source": "/crypto-exchange-fee-comparison",
       "has": [
